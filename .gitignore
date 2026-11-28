@@ -1,0 +1,85 @@
+# Write the file names or directory names that you do not want to track.
+
+# --- Note Begin ---
+#
+# rsa_public.pem 的不提交是因为在服务器会生成新的。
+# add more...
+#
+# --- Note End ---
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# --- Virtual Environment ---
+venv/
+env/
+ENV/
+
+# --- Django ---
+*.log
+local_settings.py
+media/
+# static/
+staticfiles/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# --- Secret Files ---
+/dir_tree.txt
+*.cmd
+*.pem
+.env
+.env.local
+.env.*.local
+
+# --- Database ---
+db.sqlite3
+db.sqlite3-journal
+*.sql
+
+# --- Binary ---
+*.dump
+
+#  --- System Files ---
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# --- Cache ---
+*.tmp
+*.bak
+.cache/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# --- OJ Test Data ---
+testcases/
+*.in
+*.out
+*.ans
