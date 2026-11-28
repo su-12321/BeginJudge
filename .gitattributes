@@ -1,0 +1,22 @@
+# Text files are processed automatically by default
+* text=auto
+
+# Shell scripts enforce LF line endings (required for WSL2/Linux)
+*.sh text eol=lf
+
+# Python code uses consistent LF line endings across platforms
+*.py text eol=lf
+
+# Windows batch files enforce CRLF line endings
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files are not converted
+*.png binary
+*.jpg binary
+*.ico binary
+*.pem binary
+*.pdf binary
+*.zip binary
+*.tar binary
